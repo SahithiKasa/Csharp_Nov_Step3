@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>Program</StartupObject>
+    <StartupObject>Csharp_Nov_Step3.AsyncWaitExample</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -48,6 +48,8 @@
   <ItemGroup>
     <Compile Include="1.Methods_REvison.cs" />
     <Compile Include="2.Methods_Advanced.cs" />
+    <Compile Include="Async_Call_Prac1.cs" />
+    <Compile Include="Async_Call_prac2.cs" />
     <Compile Include="Methods_CallbyRefandOut_Prac.cs" />
     <Compile Include="Methods_Callbyvalue.cs" />
     <Compile Include="Methods_Ref_Out.cs" />

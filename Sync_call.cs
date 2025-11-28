@@ -95,7 +95,7 @@ namespace SynchronousCallsContainer
             // Calculate elapsed time for sequential downloading
             var sequentialElapsedTime = preparationEndTime - PrepartionStartTime;
             Console.WriteLine($"Sequential downloading completed. Total elapsed time: {sequentialElapsedTime.TotalMilliseconds} ms.");
-
+ 
         }
     }
 
