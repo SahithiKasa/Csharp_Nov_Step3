@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>Csharp_Nov_Step3.AsyncWaitExample</StartupObject>
+    <StartupObject>ExtensitonMethodsNamepsaceDatatypes.Program</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -48,18 +48,27 @@
   <ItemGroup>
     <Compile Include="1.Methods_REvison.cs" />
     <Compile Include="2.Methods_Advanced.cs" />
-    <Compile Include="Async_Call_Prac1.cs" />
-    <Compile Include="Async_Call_prac2.cs" />
+    <Compile Include="Async\async_advanced.cs" />
+    <Compile Include="Async\async_basics.cs" />
+    <Compile Include="Async\async_OtherExample.cs" />
+    <Compile Include="Async\async_Prac1.cs" />
+    <Compile Include="Async\async_Prac2.cs" />
+    <Compile Include="Async\async_WithParams.cs" />
+    <Compile Include="ExceptionHandling.cs" />
+    <Compile Include="ExtensionMethods_Datatypes.cs" />
+    <Compile Include="Extension_Methods.cs" />
+    <Compile Include="Extension_Methods_Prac.cs" />
     <Compile Include="Methods_CallbyRefandOut_Prac.cs" />
     <Compile Include="Methods_Callbyvalue.cs" />
     <Compile Include="Methods_Ref_Out.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="Sync_call.cs" />
-    <Compile Include="Sync_Call_Practice.cs" />
+    <Compile Include="Sync\Sync_Call.cs" />
+    <Compile Include="Sync\Sync_Call_prac.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

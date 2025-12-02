@@ -4,14 +4,14 @@ using System.Threading;
 using System.Xml.Schema;
 class Program2
 {
-   public static void Main()
+    public static void Main()
     {
         Console.WriteLine("Step 1: Start");
         // Synchronous call
         WorksCompleted.Works();
         Thread.Sleep(2000);
         Console.WriteLine("Step 3: End");
-        
+
     }
     class CompletedWorks
     {
@@ -51,7 +51,7 @@ class Program2
     }
 
 
-        class WorksCompleted
+    class WorksCompleted
     {
         public static void Works()
         {
@@ -60,7 +60,7 @@ class Program2
             var WorkStartTime = DateTime.Now;
             // Record start time for sequential process
             CompletedWorks.DoWork();
-                CompletedWorks.ReadingBook();
+            CompletedWorks.ReadingBook();
             var WorkendTime = DateTime.Now;
             // 4 secs
             var sequentialElapsedTime = WorkendTime - WorkStartTime;
@@ -76,6 +76,5 @@ class Program2
 
 
 
-    
-   
+
 
