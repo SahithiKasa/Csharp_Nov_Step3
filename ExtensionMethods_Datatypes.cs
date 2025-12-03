@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Linq;
 using System.Net.NetworkInformation;
 using System.Security.Policy;
@@ -24,8 +25,8 @@ namespace ExtensitonMethodsNamepsaceDatatypes
             string[] words = input.Split(' ');   //["Hello" , "World"]
             int wordsLength = words.Length;
             return wordsLength;   //["Hello" , "World"]
-            
-           // Console.WriteLine(words.Length);
+
+            // Console.WriteLine(words.Length);
         }
 
     }
@@ -40,7 +41,32 @@ namespace ExtensitonMethodsNamepsaceDatatypes
 
             // Displaying the result
             Console.WriteLine($"Word count: {wordsCount}");
+
+
+
+
+
+
+
+
+            string str3 = "Hello,World";
+            string str2 = "Good,Morning";
+
+            // Split and combine using Concat
+            string[] finalArray = str3.Split(',')
+                                      .Concat(str2.Split(','))
+                                      .ToArray();
+
+             //Print final array
+            foreach (var item in finalArray)
+            {
+                Console.WriteLine(item);
+            }
         }
     }
-
 }
+
+
+
+        
+    

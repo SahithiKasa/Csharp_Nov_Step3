@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>ExtensitonMethodsNamepsaceDatatypes.Program</StartupObject>
+    <StartupObject>CustomExceptionContainer.Programs</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -54,7 +54,9 @@
     <Compile Include="Async\async_Prac1.cs" />
     <Compile Include="Async\async_Prac2.cs" />
     <Compile Include="Async\async_WithParams.cs" />
+    <Compile Include="Custom_Exceptions.cs" />
     <Compile Include="ExceptionHandling.cs" />
+    <Compile Include="ExceptionHandling2.cs" />
     <Compile Include="ExtensionMethods_Datatypes.cs" />
     <Compile Include="Extension_Methods.cs" />
     <Compile Include="Extension_Methods_Prac.cs" />
