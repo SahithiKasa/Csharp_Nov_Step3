@@ -56,7 +56,7 @@ Try-Catch Blocks: Exception handling in C# is typically done using try-catch blo
                 try
                 {
                     carFuelStatus = carFuelStatus.Replace(carFuelStatus, "Empty");
-                    carEngineStatus = carEngineStatus.Replace(carEngineStatus, "Bad");
+                    carEngineStatus = carEngineStatus.Replace(carEngineStatus, "Not-Good");
                     Console.WriteLine($"Customer car has issue {carFuelStatus} , {carEngineStatus}");
                 }
                 catch (NullReferenceException ex)
@@ -86,9 +86,9 @@ Try-Catch Blocks: Exception handling in C# is typically done using try-catch blo
             //string UserInputEngineStatus = "Not-Good";
 
 
-            string UserInputFuelStatus = null;    //when we assign null value to string variable then it will throw null reference exceptiom
-                                                          //because we cannot create the new instance of string with null value//
-            string UserInputEngineStatus = "Not-Good";
+            string UserInputFuelStatus= null;    //when we assign null value to string variable then it will throw null reference exceptiom
+                                        //because we cannot create the new instance of string with null value//
+            string UserInputEngineStatus= "Fine";
 
 
             CarFeatures carFeatures = new CarFeatures

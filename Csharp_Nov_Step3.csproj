@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>CustomExceptionContainer.Programs</StartupObject>
+    <StartupObject>ExceptionHandling3.Program</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -57,6 +57,7 @@
     <Compile Include="Custom_Exceptions.cs" />
     <Compile Include="ExceptionHandling.cs" />
     <Compile Include="ExceptionHandling2.cs" />
+    <Compile Include="ExceptionHandling3.cs" />
     <Compile Include="ExtensionMethods_Datatypes.cs" />
     <Compile Include="Extension_Methods.cs" />
     <Compile Include="Extension_Methods_Prac.cs" />

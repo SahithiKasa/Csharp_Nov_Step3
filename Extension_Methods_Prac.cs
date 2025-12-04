@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -8,9 +9,10 @@ namespace ExtensionMethodsPractice
 {
     public class Student
     {
-        public string Name { get; set; }
+        public string FirstName { get; set; }
         public int Marks { get; set; }
-
+        public string LastName { get; set; }
+        public string Name { get; set; }
     }
 
     public static class StudentExtensions
@@ -33,7 +35,16 @@ namespace ExtensionMethodsPractice
     {
         static void Main()
         {
-            Student s1 = new Student { Name = "Alice", Marks = 93 };
+
+
+
+            Student s1 = new Student
+            {
+                FirstName = "John",
+                LastName = "Doe",
+                Name = "Firstname" + " " + "LastName"
+            };
+
 
             s1.GetGrade();
             Console.WriteLine($"{s1.Name} Grade: {s1.GetGrade()}");
